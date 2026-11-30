@@ -1,0 +1,287 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-analytics",
+    "version": "0.1.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-metadata-0.1.0.3.jar",
+          "url": "pentabit-analytics-0.1.0.3.jar",
+          "size": 9189,
+          "sha512": "201a2c6c0f7530dbc0a05d91fb2ddf56f8d02495333b9a4febd70c979c3a0abf03e132712195c52ddf563c08ae250677a1da9b80f65c16367ea1befb9c12d350",
+          "sha256": "88c93631087520ae355ff2d69c1f900320d91a3a6cf6df6f657cace10df76209",
+          "sha1": "b172bd248436096e962d1a7b514a1662c32d4b84",
+          "md5": "45e1bc77de8584f4cc838b60dd4b8d49"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "pentabit-analytics-kotlin-0.1.0.3-sources.jar",
+          "url": "pentabit-analytics-0.1.0.3-sources.jar",
+          "size": 12816,
+          "sha512": "c23fa423b8499d6141de13bbf8e1356c58465813f7c3acd5289fd6a7b9f97c0345352461641e85e01547430a80bea002a7b128fb470b6e2996c5803cb2eecf6e",
+          "sha256": "c66214c3b22bfd8e4e2cb3a153aae0dae1758a31a49ccf1a6009946b20bf17df",
+          "sha1": "a1bf2218f28b8b358d688facb916d7bb7c152188",
+          "md5": "d4bc221ab8bb573fd7b6944fb06698a6"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-android/0.1.0.3/pentabit-analytics-android-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-android",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-android/0.1.0.3/pentabit-analytics-android-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-android",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-android/0.1.0.3/pentabit-analytics-android-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-android",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iosarm64/0.1.0.3/pentabit-analytics-iosarm64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iosarm64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iosarm64/0.1.0.3/pentabit-analytics-iosarm64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iosarm64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iosarm64/0.1.0.3/pentabit-analytics-iosarm64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iosarm64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iossimulatorarm64/0.1.0.3/pentabit-analytics-iossimulatorarm64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iossimulatorarm64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iossimulatorarm64/0.1.0.3/pentabit-analytics-iossimulatorarm64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iossimulatorarm64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iossimulatorarm64/0.1.0.3/pentabit-analytics-iossimulatorarm64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iossimulatorarm64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iosx64/0.1.0.3/pentabit-analytics-iosx64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iosx64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iosx64/0.1.0.3/pentabit-analytics-iosx64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iosx64",
+        "version": "0.1.0.3"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-analytics-iosx64/0.1.0.3/pentabit-analytics-iosx64-0.1.0.3.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-analytics-iosx64",
+        "version": "0.1.0.3"
+      }
+    }
+  ]
+}

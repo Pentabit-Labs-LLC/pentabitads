@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-ads-video/0.1.0.3/pentabit-ads-video-0.1.0.3.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-ads-video",
+    "version": "0.1.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-ads",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-video-iosSimulatorArm64Main-0.1.0.3.klib",
+          "url": "pentabit-ads-video-iossimulatorarm64-0.1.0.3.klib",
+          "size": 49027,
+          "sha512": "620dbca586b221c0c333c3285c263730460850d308c3f5d1bd8eea6008084472a52aa16402102d186cb91567404eed79e5dfbdf4019349f744208a8cdee85c7e",
+          "sha256": "bd80b429c8d00dee7f44dcb8c6fb7c68553914633e52e8cea74fb4ee36aaeab6",
+          "sha1": "8115c809ffcc035489da055bf78c9ca9f1600b72",
+          "md5": "24855798f267edc7a2f44735b01a3c37"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-ads-video-iossimulatorarm64-0.1.0.3-sources.jar",
+          "url": "pentabit-ads-video-iossimulatorarm64-0.1.0.3-sources.jar",
+          "size": 3487,
+          "sha512": "88a1f0a1b758700ed810f87ab8b76c523f689a52a027fa4317e8e27fe84bcf54487681697ba95de3561e7857414236e2e59a1d9639aea1afe32d0c5544376c65",
+          "sha256": "e5f86269ba71368c74b7e302581c914501284975a9f5fc19824cb513a69cae6e",
+          "sha1": "e94af20c2816d654007f74d84c8d7e4e296baf2c",
+          "md5": "acc8c10917b5d719c098b8f0c8368dbc"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-ads",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-video-iossimulatorarm64-0.1.0.3-metadata.jar",
+          "url": "pentabit-ads-video-iossimulatorarm64-0.1.0.3-metadata.jar",
+          "size": 3046,
+          "sha512": "6b9add803864e57df826a9023b347325c2a39748f4a7b4a326bad49a4b1eb724e0552c90f19abe605ac2733c6d0d0563f98f2bc993198ac211c5108db8cd0da0",
+          "sha256": "bdd096cbdcd207c989d2978b715cdec10706750a484ecfe4848468e516a7bc42",
+          "sha1": "b0416f3711497bb63632c2f2079b87f3da9cf71b",
+          "md5": "c4d5a7857f93f830c099abbc8f451e59"
+        }
+      ]
+    }
+  ]
+}

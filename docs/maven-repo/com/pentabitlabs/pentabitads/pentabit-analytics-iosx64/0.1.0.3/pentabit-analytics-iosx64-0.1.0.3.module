@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-analytics/0.1.0.3/pentabit-analytics-0.1.0.3.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-analytics",
+    "version": "0.1.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iosX64Main-0.1.0.3.klib",
+          "url": "pentabit-analytics-iosx64-0.1.0.3.klib",
+          "size": 58045,
+          "sha512": "7684d965814c1b4e5008cc84523066810bfd296fb6629a734e7cea08bad8d0cf0965e1156fca13d9199214102ece98b86b0c17ef9ae51233b289c3938e852480",
+          "sha256": "34432bf29a9de94dd0818d2ca57edf6969a313473fa66995b1137400bed123d0",
+          "sha1": "bd2ea1cafed01a66db655a133d01987675f53ad5",
+          "md5": "5af3bb1f0de4d6962db28047c869d216"
+        }
+      ]
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-analytics-iosx64-0.1.0.3-sources.jar",
+          "url": "pentabit-analytics-iosx64-0.1.0.3-sources.jar",
+          "size": 12816,
+          "sha512": "4ae9ebec555c4209740fd118f0bb3eac35591e20c3d845e60c97c8d7591dfcda2daf72aba9f7164907391dc19ebeae1a593258131d6f4baddfe6c4d876914388",
+          "sha256": "1c61badf051730f349aec89604dd12cee57a448a48bb796d7dce74bcbc3bcb7b",
+          "sha1": "2169e4be3e97e3eb9c5dd5d69e0f5870a26c0fe7",
+          "md5": "b003dac75a6e99d928a8fad9f9d1db7f"
+        }
+      ]
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iosx64-0.1.0.3-metadata.jar",
+          "url": "pentabit-analytics-iosx64-0.1.0.3-metadata.jar",
+          "size": 2632,
+          "sha512": "e9f79df4dd146ef055bed91b774b1e721b7a66bf3bd7b10b1ebadd3646448b35bc0efb5b0c110dab2c31f34b46f2a042b870ac29a208dfa17b4e8bb9ed6822f2",
+          "sha256": "5ec5eca07db7baa822f814529977447a90867a1823f611147d14df5e7aef11ee",
+          "sha1": "0e3c0be9f09183283c35ed8a4ae87fd09d31a79e",
+          "md5": "55dbc71b63579cf3d9f6bb5dedaf1a53"
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@ Show ads from the Pentabit ad network in your Android and iOS apps. Add the SDK,
 | Native | `NativeAdLoader` / `NativeAd`, `PentabitNativeAdView` (Android) | Your layout inside a native ad view, like AdMob |
 | Icon | `NativeAdLoader` / `NativeAd`, `PentabitIconAdView` (Android) | An icon tile with size and animation |
 
-Requirements: Android 7.0+ (API 24) or iOS 14+. You need an **app key** and **ad unit IDs** from the Pentabit team. An ad unit ID (like `aks-xxxxxxxxxxx-xxx`, created in the portal under Ad units) names one ad slot in your app (for example the banner at the bottom of your home screen).
+Requirements: Android 7.0+ (API 24) or iOS 14+. You need an **app key** and **ad unit IDs** from the Pentabit team. An ad unit ID (like `pa-xxxxxxxxxxx-xxx`, created in the portal under Ad units) names one ad slot in your app (for example the banner at the bottom of your home screen).
 
 ## Installation at a glance
 
@@ -172,7 +172,7 @@ Load early (for example when the screen starts). `ad.isReady` tells you if it ca
 
 // usage in Compose
 val host = rememberAdHost()
-val interstitial = remember { InterstitialController("aks-xxxxxxxxxxx-xxx").also { it.load() } }
+val interstitial = remember { InterstitialController("pa-xxxxxxxxxxx-xxx").also { it.load() } }
 Button(onClick = { interstitial.show(host) { goToNextScreen() } }) { Text("Next") }
 ```
 
@@ -222,7 +222,7 @@ class RewardedController(adUnitId: String) {
 
 // usage in Compose
 val host = rememberAdHost()
-val rewarded = remember { RewardedController("aks-xxxxxxxxxxx-xxx").also { it.load() } }
+val rewarded = remember { RewardedController("pa-xxxxxxxxxxx-xxx").also { it.load() } }
 Button(enabled = rewarded.ready, onClick = { rewarded.show(host) { giveLives(it.amount) } }) { Text("Watch for a life") }
 ```
 
@@ -325,7 +325,7 @@ actual fun PentabitBanner(adUnitId: String, modifier: Modifier, listener: Banner
 }
 
 // usage in shared UI
-PentabitBanner("aks-xxxxxxxxxxx-xxx", listener = object : BannerListener() {
+PentabitBanner("pa-xxxxxxxxxxx-xxx", listener = object : BannerListener() {
     override fun onLoaded() { }
     override fun onLoadFailed(error: AdError) { }
     override fun onShown() { }
@@ -405,7 +405,7 @@ private fun NativeCard(ad: NativeAd, modifier: Modifier) {
 }
 
 // usage in shared UI
-PentabitNative("aks-xxxxxxxxxxx-xxx", Modifier.fillMaxWidth())
+PentabitNative("pa-xxxxxxxxxxx-xxx", Modifier.fillMaxWidth())
 ```
 
 #### Revenue reporting
@@ -413,7 +413,7 @@ PentabitNative("aks-xxxxxxxxxxx-xxx", Modifier.fillMaxWidth())
 Pass a `NativeAdEventListener` as `listener`:
 
 ```kotlin
-PentabitNative("aks-xxxxxxxxxxx-xxx", listener = object : NativeAdEventListener() {
+PentabitNative("pa-xxxxxxxxxxx-xxx", listener = object : NativeAdEventListener() {
     override fun onAdImpression() { }
     override fun onAdPaid(value: AdValue) {
         logRevenue(value.valueMicros / 1_000_000.0, value.currencyCode)
@@ -494,7 +494,7 @@ private fun IconTile(ad: NativeAd, size: Dp, animation: IconAnimation) {
 }
 
 // usage in shared UI
-PentabitIconAd("aks-xxxxxxxxxxx-xxx", size = 64.dp, animation = IconAnimation.Bounce)
+PentabitIconAd("pa-xxxxxxxxxxx-xxx", size = 64.dp, animation = IconAnimation.Bounce)
 ```
 
 #### Revenue reporting
@@ -502,7 +502,7 @@ PentabitIconAd("aks-xxxxxxxxxxx-xxx", size = 64.dp, animation = IconAnimation.Bo
 Same as native: pass a `NativeAdEventListener` as `listener`:
 
 ```kotlin
-PentabitIconAd("aks-xxxxxxxxxxx-xxx", listener = object : NativeAdEventListener() {
+PentabitIconAd("pa-xxxxxxxxxxx-xxx", listener = object : NativeAdEventListener() {
     override fun onAdImpression() { }
     override fun onAdPaid(value: AdValue) {
         logRevenue(value.valueMicros / 1_000_000.0, value.currencyCode)
@@ -584,7 +584,7 @@ A full-screen ad between screens.
 #### Load
 
 ```kotlin
-private val interstitial = PentabitAds.interstitial("aks-xxxxxxxxxxx-xxx")
+private val interstitial = PentabitAds.interstitial("pa-xxxxxxxxxxx-xxx")
 
 interstitial.load(object : AdLoadListener() {
     override fun onLoaded() { }                       // ready to show
@@ -630,7 +630,7 @@ A full-screen ad the user watches to earn a reward.
 #### Load
 
 ```kotlin
-private val rewarded = PentabitAds.rewarded("aks-xxxxxxxxxxx-xxx")
+private val rewarded = PentabitAds.rewarded("pa-xxxxxxxxxxx-xxx")
 
 rewarded.load(object : AdLoadListener() {
     override fun onLoaded() { watchButton.isEnabled = true }
@@ -674,7 +674,7 @@ A full-screen ad shown when the app opens or returns to the foreground.
 #### Load
 
 ```kotlin
-private val appOpen = PentabitAds.appOpen("aks-xxxxxxxxxxx-xxx")
+private val appOpen = PentabitAds.appOpen("pa-xxxxxxxxxxx-xxx")
 
 appOpen.load(object : AdLoadListener() {
     override fun onLoaded() { }
@@ -732,7 +732,7 @@ binding.banner.adSize = BannerSize.LARGE_BANNER   // before load
 ```
 
 ```kotlin
-binding.banner.load("aks-xxxxxxxxxxx-xxx", object : BannerListener() {
+binding.banner.load("pa-xxxxxxxxxxx-xxx", object : BannerListener() {
     override fun onLoaded() { }                       // the banner is ready and is shown
     override fun onLoadFailed(error: AdError) { binding.banner.visibility = View.GONE }
     override fun onShown() { }
@@ -762,7 +762,7 @@ fun PentabitBanner(adUnitId: String, modifier: Modifier = Modifier, listener: Ba
 }
 
 // usage
-PentabitBanner("aks-xxxxxxxxxxx-xxx", listener = object : BannerListener() {
+PentabitBanner("pa-xxxxxxxxxxx-xxx", listener = object : BannerListener() {
     override fun onLoadFailed(error: AdError) { }
 })
 ```
@@ -787,7 +787,7 @@ An ad you lay out yourself. Like AdMob's `NativeAdView`: put your views inside a
 ```kotlin
 private var nativeAd: NativeAd? = null
 
-PentabitAds.nativeAds("aks-xxxxxxxxxxx-xxx").load(object : NativeAdListener() {
+PentabitAds.nativeAds("pa-xxxxxxxxxxx-xxx").load(object : NativeAdListener() {
     override fun onLoaded(ad: NativeAd) {
         nativeAd?.destroy()                           // free the previous ad
         nativeAd = ad
@@ -872,7 +872,7 @@ fun PentabitNative(adUnitId: String, modifier: Modifier = Modifier, listener: Na
 }
 
 // usage
-PentabitNative("aks-xxxxxxxxxxx-xxx")
+PentabitNative("pa-xxxxxxxxxxx-xxx")
 ```
 
 #### Revenue reporting
@@ -899,7 +899,7 @@ The advertised app's icon in a small tile with an "Ad" tag, an (i) button and an
 ```kotlin
 private var iconAd: NativeAd? = null
 
-PentabitAds.iconAds("aks-xxxxxxxxxxx-xxx").load(object : NativeAdListener() {
+PentabitAds.iconAds("pa-xxxxxxxxxxx-xxx").load(object : NativeAdListener() {
     override fun onLoaded(ad: NativeAd) {
         iconAd?.destroy()
         iconAd = ad
@@ -967,7 +967,7 @@ fun PentabitIconAd(
 }
 
 // usage
-PentabitIconAd("aks-xxxxxxxxxxx-xxx", size = IconAdSize.SMALL, animation = IconAdAnimation.BOUNCE)
+PentabitIconAd("pa-xxxxxxxxxxx-xxx", size = IconAdSize.SMALL, animation = IconAdAnimation.BOUNCE)
 ```
 
 #### Revenue reporting
@@ -1056,7 +1056,7 @@ final class LoadListener: AdLoadListener {
 }
 
 // Keep these as properties so they stay alive
-let interstitial = PentabitAds.shared.interstitial(placementId: "aks-xxxxxxxxxxx-xxx")
+let interstitial = PentabitAds.shared.interstitial(placementId: "pa-xxxxxxxxxxx-xxx")
 let loadListener = LoadListener()
 interstitial.load(listener: loadListener)
 ```
@@ -1098,7 +1098,7 @@ override func onAdPaid(value: AdValue) {
 #### Load
 
 ```swift
-let rewarded = PentabitAds.shared.rewarded(placementId: "aks-xxxxxxxxxxx-xxx")
+let rewarded = PentabitAds.shared.rewarded(placementId: "pa-xxxxxxxxxxx-xxx")
 rewarded.load(listener: loadListener)     // same LoadListener as above
 ```
 
@@ -1136,7 +1136,7 @@ override func onAdPaid(value: AdValue) {
 #### Load
 
 ```swift
-let appOpen = PentabitAds.shared.appOpen(placementId: "aks-xxxxxxxxxxx-xxx")
+let appOpen = PentabitAds.shared.appOpen(placementId: "pa-xxxxxxxxxxx-xxx")
 appOpen.load(listener: loadListener)
 ```
 
@@ -1180,7 +1180,7 @@ final class BannerEvents: BannerListener {
 
 let banner = PentabitBannerView(frame: CGRect(x: 0, y: 0, width: 320, height: 50))
 view.addSubview(banner)
-banner.load(placementId: "aks-xxxxxxxxxxx-xxx", listener: BannerEvents())
+banner.load(placementId: "pa-xxxxxxxxxxx-xxx", listener: BannerEvents())
 // when you are done with it:
 banner.destroy()
 ```
@@ -1200,7 +1200,7 @@ struct PentabitBanner: UIViewRepresentable {
 }
 
 // usage
-PentabitBanner(adUnitId: "aks-xxxxxxxxxxx-xxx").frame(width: 320, height: 50)
+PentabitBanner(adUnitId: "pa-xxxxxxxxxxx-xxx").frame(width: 320, height: 50)
 ```
 
 #### Revenue reporting
@@ -1229,7 +1229,7 @@ final class NativeListener: NativeAdListener {
 
 let nativeListener = NativeListener()
 nativeListener.loaded = { ad in self.showNative(ad) }
-PentabitAds.shared.nativeAds(placementId: "aks-xxxxxxxxxxx-xxx").load(listener: nativeListener)
+PentabitAds.shared.nativeAds(placementId: "pa-xxxxxxxxxxx-xxx").load(listener: nativeListener)
 ```
 
 #### Show
@@ -1271,7 +1271,7 @@ ad.setEventListener(listener: NativeEvents())
 #### Load
 
 ```swift
-PentabitAds.shared.iconAds(placementId: "aks-xxxxxxxxxxx-xxx").load(listener: nativeListener)   // same NativeListener as native
+PentabitAds.shared.iconAds(placementId: "pa-xxxxxxxxxxx-xxx").load(listener: nativeListener)   // same NativeListener as native
 ```
 
 #### Show
