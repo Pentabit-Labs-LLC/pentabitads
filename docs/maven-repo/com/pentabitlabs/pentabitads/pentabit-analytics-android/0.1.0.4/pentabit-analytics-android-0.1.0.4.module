@@ -1,0 +1,191 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-analytics/0.1.0.4/pentabit-analytics-0.1.0.4.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-analytics",
+    "version": "0.1.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.4"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-release.aar",
+          "url": "pentabit-analytics-android-0.1.0.4.aar",
+          "size": 72891,
+          "sha512": "efe7ac39da0efd3edd39cb288e82dd8a7d8b24711cdd7bad5106e53062f40e272e151c190a58b0084610a7248faa21f09e500023fc3ac1f29437e07b3c876da1",
+          "sha256": "626945c4a69f442e107971c694aebd66015bc921510a6a345dfdd2b70d4053d4",
+          "sha1": "70c2939dbb06d02119589958db43b4ea9110297a",
+          "md5": "58755eb3debbd1461854481a42bde7e1"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.installreferrer",
+          "module": "installreferrer",
+          "version": {
+            "requires": "2.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.4"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.4"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-release.aar",
+          "url": "pentabit-analytics-android-0.1.0.4.aar",
+          "size": 72891,
+          "sha512": "efe7ac39da0efd3edd39cb288e82dd8a7d8b24711cdd7bad5106e53062f40e272e151c190a58b0084610a7248faa21f09e500023fc3ac1f29437e07b3c876da1",
+          "sha256": "626945c4a69f442e107971c694aebd66015bc921510a6a345dfdd2b70d4053d4",
+          "sha1": "70c2939dbb06d02119589958db43b4ea9110297a",
+          "md5": "58755eb3debbd1461854481a42bde7e1"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "pentabit-analytics-android-0.1.0.4-sources.jar",
+          "url": "pentabit-analytics-android-0.1.0.4-sources.jar",
+          "size": 14409,
+          "sha512": "3d44e495c10e75aad9520eaa26323b545cb8b409617eb9efa2f42c082b52423a2a4fcb3b81af8b2ec085ec5afa3f0d28bbf2006f53d640f0cfdd6d2057716f2c",
+          "sha256": "18883cf831439159d182ffc5c4a07bd806341d74c2bc8a34c99f72d14aa784e4",
+          "sha1": "977a798a0a6b51d16efe77165c117d8145b7fddc",
+          "md5": "b92378d52534a18d23a22b3fbd25f915"
+        }
+      ]
+    }
+  ]
+}

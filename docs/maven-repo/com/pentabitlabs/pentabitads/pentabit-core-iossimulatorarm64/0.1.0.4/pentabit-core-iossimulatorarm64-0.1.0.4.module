@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-core/0.1.0.4/pentabit-core-0.1.0.4.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-core",
+    "version": "0.1.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-iosSimulatorArm64Main-0.1.0.4.klib",
+          "url": "pentabit-core-iossimulatorarm64-0.1.0.4.klib",
+          "size": 329822,
+          "sha512": "470abef77b8018a373b11ec227fb621754c2f60826aad45661753f9b877f42f08da590bfd0369846a757a44b15b37340ec8f9a697c2eb5d56b9a1666c0312810",
+          "sha256": "cd78c929ad33fb74b87210b6ad82eaf376e504f41ca951a4b8d7d745f26f115c",
+          "sha1": "565160184103f4d752a851e5d705c6e9e900146d",
+          "md5": "91ace822bac1173c10eaf75cbcc3744e"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-core-iossimulatorarm64-0.1.0.4-sources.jar",
+          "url": "pentabit-core-iossimulatorarm64-0.1.0.4-sources.jar",
+          "size": 52671,
+          "sha512": "e6ce30f997648ec35d5f1a150c470fcbbea7f74eccc81d7bb236fecd59614b4757f186dc001e269b4435980e30e1635ad5131bea33baf0dfc785931610586176",
+          "sha256": "6a8745fcf6d42865c48be2ba06fe925358673cae92ddd8e138db9b98a4b1c0b3",
+          "sha1": "cc4eccdc2e05893f4fbad60749d05e8012af2fd0",
+          "md5": "17d4003caf77e9e670d23462a569f194"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-iossimulatorarm64-0.1.0.4-metadata.jar",
+          "url": "pentabit-core-iossimulatorarm64-0.1.0.4-metadata.jar",
+          "size": 2494,
+          "sha512": "c64d736fba180f7e9ed94326d0d50cec11a5fdbdc70b6856424cba18676d1fbed41c96b3eeaff8717930c821ee46658fff7b281e40dbf07efb93a389d7561c03",
+          "sha256": "cffffff30f99c514ce42742d75088843f5881f8ac20c61a04c5e807e54d1e967",
+          "sha1": "2b7b3b0a5a3d0d18278f38eeae4d58b26fc26766",
+          "md5": "511c331b4a3c6f3c82997fe44cb84511"
+        }
+      ]
+    }
+  ]
+}

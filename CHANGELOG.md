@@ -2,6 +2,9 @@
 
 Versions are `Major.Minor.Patch.Build`. `scripts/release.sh` adds each entry automatically from the commit messages.
 
+## 0.1.0.4
+- Reliable install, session and retention reporting
+
 ## 0.1.0.3
 - Fix iOS foreground check for Kotlin 2.2
 - Added support for the retention and session length analytics
