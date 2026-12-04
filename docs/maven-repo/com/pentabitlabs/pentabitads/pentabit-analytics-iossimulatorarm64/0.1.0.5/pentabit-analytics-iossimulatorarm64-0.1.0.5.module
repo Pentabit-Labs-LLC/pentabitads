@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-analytics/0.1.0.5/pentabit-analytics-0.1.0.5.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-analytics",
+    "version": "0.1.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iosSimulatorArm64Main-0.1.0.5.klib",
+          "url": "pentabit-analytics-iossimulatorarm64-0.1.0.5.klib",
+          "size": 63547,
+          "sha512": "651366d2bc0383772b6a298b25d24133689e57047e14e282caf2fba0eead74cfe2074d8fe4ed9b1ff15e60ece07a67fc90edb1b65ef5901f303107a117b72f69",
+          "sha256": "1108c5dccc825f9d2b3e9a039d71346861d373efba3b8e63aa1401a7246e447f",
+          "sha1": "44b98eaf255495aa1cd0875d3918a2097b5cdb7d",
+          "md5": "4681c461306495a04f613230f08595ed"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-analytics-iossimulatorarm64-0.1.0.5-sources.jar",
+          "url": "pentabit-analytics-iossimulatorarm64-0.1.0.5-sources.jar",
+          "size": 13790,
+          "sha512": "5183d52225c031b0fc67c39018389df42ab54382c9cefa55e535d629b0efa5388b3b8070e6df6411d877b0c38f77608359d21f0072d75f4c932f533f557476b0",
+          "sha256": "febcb464d01bd7833f1991774c4a6b30ad77a96469cf23ac18c2bde130b4265b",
+          "sha1": "f9a6ec3bad1f4b9de1393e7e48c89a1af1cad553",
+          "md5": "af909592f8c5d99e8a7e717b4d6cc1ff"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iossimulatorarm64-0.1.0.5-metadata.jar",
+          "url": "pentabit-analytics-iossimulatorarm64-0.1.0.5-metadata.jar",
+          "size": 2632,
+          "sha512": "6a7da08b08d193c16466e2f7d2c92453f09e35d53c3696b1f0609cb8e838b6a6913ec1ee9eac771620850b7b3bcbc9f373d250dc8f1116792209c401a954743a",
+          "sha256": "e092ce87d82619bf432b79b5d3ee298574aff789a6567563444b611239d44c9e",
+          "sha1": "b188d471b50d00b91ec5c8c0f896dbd49ed5dc2a",
+          "md5": "31f155cd64accb7302275129fdab6e16"
+        }
+      ]
+    }
+  ]
+}

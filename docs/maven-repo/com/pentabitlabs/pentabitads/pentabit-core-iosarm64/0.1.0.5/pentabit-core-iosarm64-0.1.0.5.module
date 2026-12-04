@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-core/0.1.0.5/pentabit-core-0.1.0.5.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-core",
+    "version": "0.1.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-iosArm64Main-0.1.0.5.klib",
+          "url": "pentabit-core-iosarm64-0.1.0.5.klib",
+          "size": 329748,
+          "sha512": "4033985228f4f668e84fd73f0405b3635e9c30864576290d9b085978da3eb522302c7af9b0b066bc23502b99d60713524c4cbf8ecd3f7cf11bc4a254bc23a4d6",
+          "sha256": "0018602d50a8d38e7fe0ab7dbcf9c4047cbd080af959cdeee40f8ab9c7bdd5a6",
+          "sha1": "4b1e8b2a685a2e4dbe800efcd741543adc07d238",
+          "md5": "3bb462a421283c01f03264fa2b39deab"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-core-iosarm64-0.1.0.5-sources.jar",
+          "url": "pentabit-core-iosarm64-0.1.0.5-sources.jar",
+          "size": 52670,
+          "sha512": "8b470567ba39eed37d82a6535a07c2f0097d4c4ec07768bd6061d9e76bd13f33e5662049433f1052d3b86a7b6e913488e30b0824f2c692755abc73f35bba552c",
+          "sha256": "943945430e9f59806d28985f1fb5ecceab2c5b9066c70392ef3f42c656ee3dc9",
+          "sha1": "b1d1fd12646aa3f115bd2395ed16534ee622c06a",
+          "md5": "fafa747d3e594fb8b4bcc30fb74517ad"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-iosarm64-0.1.0.5-metadata.jar",
+          "url": "pentabit-core-iosarm64-0.1.0.5-metadata.jar",
+          "size": 2494,
+          "sha512": "2a5af3107c5cd6c534e04850933e99222a3d35191ecc0c149f1c3e162c26f33c53d4c1bf4a1e7835a983ec5d2ebac59430b5f67858ff0eef23bec47afc702e4a",
+          "sha256": "ede655e79b9c60437de6d57d5eb853541fc6ad796b741fc9c19901a573eaae0c",
+          "sha1": "091ec52bfde1193c9942e801f27bec5750c8d36e",
+          "md5": "0b98137c4fe54386ba1c834d7b0ab3cc"
+        }
+      ]
+    }
+  ]
+}

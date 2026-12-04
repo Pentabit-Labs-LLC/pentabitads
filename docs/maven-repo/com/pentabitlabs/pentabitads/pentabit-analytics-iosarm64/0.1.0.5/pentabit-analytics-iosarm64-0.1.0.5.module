@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-analytics/0.1.0.5/pentabit-analytics-0.1.0.5.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-analytics",
+    "version": "0.1.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iosArm64Main-0.1.0.5.klib",
+          "url": "pentabit-analytics-iosarm64-0.1.0.5.klib",
+          "size": 63481,
+          "sha512": "0428a89cb00f0cc56354ed603a144f7dad662daa074de452fce4848d09318dcf25789ffbae68d69092e504f17110841a600f04bd23c3808b80cee05ba02440b2",
+          "sha256": "2bc478734d80f6842a58af38776e84640481554d79b8d92ca44465864f89432b",
+          "sha1": "060a57058bf83853e73a2e8e3df4b576d4010efd",
+          "md5": "afee5cdf6a156e4362afc67168f109e8"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-analytics-iosarm64-0.1.0.5-sources.jar",
+          "url": "pentabit-analytics-iosarm64-0.1.0.5-sources.jar",
+          "size": 13790,
+          "sha512": "5183d52225c031b0fc67c39018389df42ab54382c9cefa55e535d629b0efa5388b3b8070e6df6411d877b0c38f77608359d21f0072d75f4c932f533f557476b0",
+          "sha256": "febcb464d01bd7833f1991774c4a6b30ad77a96469cf23ac18c2bde130b4265b",
+          "sha1": "f9a6ec3bad1f4b9de1393e7e48c89a1af1cad553",
+          "md5": "af909592f8c5d99e8a7e717b4d6cc1ff"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.1.0.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iosarm64-0.1.0.5-metadata.jar",
+          "url": "pentabit-analytics-iosarm64-0.1.0.5-metadata.jar",
+          "size": 2632,
+          "sha512": "6a7da08b08d193c16466e2f7d2c92453f09e35d53c3696b1f0609cb8e838b6a6913ec1ee9eac771620850b7b3bcbc9f373d250dc8f1116792209c401a954743a",
+          "sha256": "e092ce87d82619bf432b79b5d3ee298574aff789a6567563444b611239d44c9e",
+          "sha1": "b188d471b50d00b91ec5c8c0f896dbd49ed5dc2a",
+          "md5": "31f155cd64accb7302275129fdab6e16"
+        }
+      ]
+    }
+  ]
+}

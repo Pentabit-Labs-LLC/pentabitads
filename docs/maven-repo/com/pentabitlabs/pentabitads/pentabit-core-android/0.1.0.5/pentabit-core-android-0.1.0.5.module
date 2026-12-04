@@ -1,0 +1,170 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-core/0.1.0.5/pentabit-core-0.1.0.5.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-core",
+    "version": "0.1.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-release.aar",
+          "url": "pentabit-core-android-0.1.0.5.aar",
+          "size": 352235,
+          "sha512": "a7ace2443f9ebd464d113b870f56f3f0629aaed840bba05ee83023e712d7db1116a643d7487f33d1a9c9dfdc829f245550b64dcfeea96f8e5d20d1f17c9c6b19",
+          "sha256": "ce48ff57368f089c7cad4da50cba84060e8810c3bbe429d60e8d3d33f26b71c5",
+          "sha1": "8c70ae7fe292dcfec7207fd946be955a4f30692b",
+          "md5": "2ebaa82bb7d923ee72402ab62dbb96d4"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-release.aar",
+          "url": "pentabit-core-android-0.1.0.5.aar",
+          "size": 352235,
+          "sha512": "a7ace2443f9ebd464d113b870f56f3f0629aaed840bba05ee83023e712d7db1116a643d7487f33d1a9c9dfdc829f245550b64dcfeea96f8e5d20d1f17c9c6b19",
+          "sha256": "ce48ff57368f089c7cad4da50cba84060e8810c3bbe429d60e8d3d33f26b71c5",
+          "sha1": "8c70ae7fe292dcfec7207fd946be955a4f30692b",
+          "md5": "2ebaa82bb7d923ee72402ab62dbb96d4"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "pentabit-core-android-0.1.0.5-sources.jar",
+          "url": "pentabit-core-android-0.1.0.5-sources.jar",
+          "size": 52722,
+          "sha512": "46e4c8cff50bfd503205e2db7b06b261457e1bcc8d2027e2171f6c948d677a07e6ff2fb9908663fe0b3a6c855f866fd8eac7505350d0699a7d4da852ebefe2c3",
+          "sha256": "d66f1f879b3836792acbba0822f338a5baaf2257f64051ebd63a11835acc453d",
+          "sha1": "a665b7a2514cc56d383c59e525b9ad4c50411901",
+          "md5": "abf71780b0c67096af780e5a6359dc6f"
+        }
+      ]
+    }
+  ]
+}

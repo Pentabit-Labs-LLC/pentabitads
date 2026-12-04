@@ -2,6 +2,9 @@
 
 Versions are `Major.Minor.Patch.Build`. `scripts/release.sh` adds each entry automatically from the commit messages.
 
+## 0.1.0.5
+- Privacy Policy default URL updated
+
 ## 0.1.0.4
 - Reliable install, session and retention reporting
 
