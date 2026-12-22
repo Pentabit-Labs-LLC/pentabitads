@@ -144,7 +144,7 @@ Every ad is either your own cross promotion or an advertising ad, and you can te
 
 | Where | What you get |
 |---|---|
-| Load succeeded | `onLoaded(info: AdInfo)` (called right after `onLoaded()`): `info.adSource` (`CROSS_PROMOTION` or `ADVERTISING`), `info.campaignId`, `info.creativeId`, `info.requestId`, `info.placementId`, `info.format` |
+| Load succeeded | `onLoaded(info: AdInfo)` (use it instead of `onLoaded()`; both are called, so existing code keeps working): `info.adSource` (`CROSS_PROMOTION` or `ADVERTISING`), `info.campaignId`, `info.creativeId`, `info.requestId`, `info.placementId`, `info.format` |
 | Load failed | `error.adSource` on the `AdError` in `onLoadFailed(error)`: which kind of ad had no fill |
 | Show, impression, click, close, show failed | `ad.adInfo` (`interstitial.adInfo`, `banner.adInfo`, `nativeAd.adInfo`), and `error.adSource` in `onShowFailed(error)` |
 | Paid | `value.source` and `value.campaignId` on `AdValue` |
@@ -168,8 +168,7 @@ class InterstitialController(adUnitId: String) {
     private val ad = PentabitAds.interstitial(adUnitId)
 
     fun load() = ad.load(object : AdLoadListener() {
-        override fun onLoaded() { }                       // ready to show
-        override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
+        override fun onLoaded(info: AdInfo) { Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }  // ready to show
         override fun onLoadFailed(error: AdError) { }     // error.code and error.message say why
     })
     // the class continues under "Show"
@@ -220,8 +219,7 @@ class RewardedController(adUnitId: String) {
         private set
 
     fun load() = ad.load(object : AdLoadListener() {
-        override fun onLoaded() { ready = true }
-        override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
+        override fun onLoaded(info: AdInfo) { ready = true; Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }
         override fun onLoadFailed(error: AdError) { ready = false }
     })
     // the class continues under "Show"
@@ -269,9 +267,8 @@ class AppOpenController(adUnitId: String) {
     private val ad = PentabitAds.appOpen(adUnitId)
 
     fun load() = ad.load(object : AdLoadListener() {
-        override fun onLoaded() { }
-        override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
-        override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+        override fun onLoaded(info: AdInfo) { Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }
+        override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
     })
     // the class continues under "Show"
 ```
@@ -349,9 +346,8 @@ actual fun PentabitBanner(adUnitId: String, modifier: Modifier, listener: Banner
 
 // usage in shared UI
 PentabitBanner("pa-xxxxxxxxxxx-xxx", listener = object : BannerListener() {
-    override fun onLoaded() { }
-    override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
-    override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override fun onLoaded(info: AdInfo) { Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }
+    override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
     override fun onShown() { }
     override fun onClicked() { }
 })
@@ -391,7 +387,7 @@ fun PentabitNative(adUnitId: String, modifier: Modifier = Modifier, listener: Na
                 loaded = ad
                 nativeAd = ad
             }
-            override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+            override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
         })
         onDispose { loaded?.destroy() }           // free the ad when it leaves the screen
     }
@@ -476,7 +472,7 @@ fun PentabitIconAd(
                 loaded = ad
                 iconAd = ad
             }
-            override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+            override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
         })
         onDispose { loaded?.destroy() }
     }
@@ -615,8 +611,7 @@ A full-screen ad between screens.
 private val interstitial = PentabitAds.interstitial("pa-xxxxxxxxxxx-xxx")
 
 interstitial.load(object : AdLoadListener() {
-    override fun onLoaded() { }                       // ready to show
-    override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
+    override fun onLoaded(info: AdInfo) { Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }  // ready to show
     override fun onLoadFailed(error: AdError) { }     // error.code and error.message say why
 })
 ```
@@ -662,8 +657,7 @@ A full-screen ad the user watches to earn a reward.
 private val rewarded = PentabitAds.rewarded("pa-xxxxxxxxxxx-xxx")
 
 rewarded.load(object : AdLoadListener() {
-    override fun onLoaded() { watchButton.isEnabled = true }
-    override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
+    override fun onLoaded(info: AdInfo) { watchButton.isEnabled = true; Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }
     override fun onLoadFailed(error: AdError) { watchButton.isEnabled = false }
 })
 ```
@@ -707,9 +701,8 @@ A full-screen ad shown when the app opens or returns to the foreground.
 private val appOpen = PentabitAds.appOpen("pa-xxxxxxxxxxx-xxx")
 
 appOpen.load(object : AdLoadListener() {
-    override fun onLoaded() { }
-    override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
-    override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override fun onLoaded(info: AdInfo) { Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }
+    override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
 })
 ```
 
@@ -764,8 +757,7 @@ binding.banner.adSize = BannerSize.LARGE_BANNER   // before load
 
 ```kotlin
 binding.banner.load("pa-xxxxxxxxxxx-xxx", object : BannerListener() {
-    override fun onLoaded() { }                       // the banner is ready and is shown
-    override fun onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
+    override fun onLoaded(info: AdInfo) { Log.d("Ads", "loaded: ${info.adSource} campaign ${info.campaignId}") }  // the banner is ready and is shown
     override fun onLoadFailed(error: AdError) { binding.banner.visibility = View.GONE }
     override fun onShown() { }
     override fun onClicked() { }
@@ -795,7 +787,7 @@ fun PentabitBanner(adUnitId: String, modifier: Modifier = Modifier, listener: Ba
 
 // usage
 PentabitBanner("pa-xxxxxxxxxxx-xxx", listener = object : BannerListener() {
-    override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
 })
 ```
 
@@ -827,7 +819,7 @@ PentabitAds.nativeAds("pa-xxxxxxxxxxx-xxx").load(object : NativeAdListener() {
         nativeAd = ad
         showNative(ad)                                // see "Show" below
     }
-    override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
 })
 ```
 
@@ -941,7 +933,7 @@ PentabitAds.iconAds("pa-xxxxxxxxxxx-xxx").load(object : NativeAdListener() {
         iconAd = ad
         showIcon(ad)                                  // see "Show" below
     }
-    override fun onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
 })
 ```
 
@@ -1087,9 +1079,8 @@ Every format reports `onAdImpression()` (once per ad) and, right after it, `onAd
 ```swift
 final class LoadListener: AdLoadListener {
     var ready: () -> Void = {}
-    override func onLoaded() { ready() }                              // ready to show
-    override func onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
-    override func onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override func onLoaded(info: AdInfo) { ready(); print("loaded: \(info.adSource) campaign \(String(describing: info.campaignId))") }  // ready to show
+    override func onLoadFailed(error: AdError) { print("failed for \(error.adSource): \(error.message)") }
 }
 
 // Keep these as properties so they stay alive
@@ -1209,9 +1200,8 @@ banner.adSize = .largeBanner   // before load
 
 ```swift
 final class BannerEvents: BannerListener {
-    override func onLoaded() { }
-    override func onLoaded(info: AdInfo) { }               // cross promotion or advertising: info.adSource, info.campaignId
-    override func onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override func onLoaded(info: AdInfo) { print("loaded: \(info.adSource) campaign \(String(describing: info.campaignId))") }
+    override func onLoadFailed(error: AdError) { print("failed for \(error.adSource): \(error.message)") }
     override func onShown() { }
     override func onClicked() { }
 }
@@ -1264,7 +1254,7 @@ On iOS you draw the ad with your own views and report what happens. You must sho
 final class NativeListener: NativeAdListener {
     var loaded: (NativeAd) -> Void = { _ in }
     override func onLoaded(ad: NativeAd) { loaded(ad) }
-    override func onLoadFailed(error: AdError) { }     // error.adSource says which kind of ad failed
+    override func onLoadFailed(error: AdError) { print("failed for \(error.adSource): \(error.message)") }
 }
 
 let nativeListener = NativeListener()
