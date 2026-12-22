@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-ads/0.2.0.0/pentabit-ads-0.2.0.0.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-ads",
+    "version": "0.2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-analytics",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-iosArm64Main-0.2.0.0.klib",
+          "url": "pentabit-ads-iosarm64-0.2.0.0.klib",
+          "size": 204970,
+          "sha512": "e468ddf9f1810120c44479a5a4b5862c095353485effab758fd03a3dbff7c70a959c173d606a7cf4d871d4ada3d8a4ecd4a289f386acd9713553be86810ddaf5",
+          "sha256": "a142715f58e4c7043f9401143dc6430721b09a729dcae3b230428a12ffe40b0f",
+          "sha1": "5547fcd115872d25a206ff54e49add0a75d8cdef",
+          "md5": "44a47464861f17a848cda2fcd81c4183"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-ads-iosarm64-0.2.0.0-sources.jar",
+          "url": "pentabit-ads-iosarm64-0.2.0.0-sources.jar",
+          "size": 26182,
+          "sha512": "ee179178189d4f50d04fd014fbf5ac42e8861b15b5d2afd5a0b72f41c89a9e40ed370fd4f598fd4a2f92e5e6ebd1c63415fcd963ad88f8f9f91e649b352d9bc6",
+          "sha256": "fb4573d8fd985c553e40d4c02fab2540fca3d2de0cb95b534fa36220de3dd6b4",
+          "sha1": "3eee20e66aeaf7e597e011e4093da11e5e75d33a",
+          "md5": "233ee4762dda5226e66aa6a0a5f95562"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-analytics",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-iosarm64-0.2.0.0-metadata.jar",
+          "url": "pentabit-ads-iosarm64-0.2.0.0-metadata.jar",
+          "size": 6762,
+          "sha512": "333902ee01cfb2ce5d50837ae0de1c85ef05c976350a99d466a3c6b887e622efba1ad05a8be582788fb5e9c401298add561e28e49a3b5f68715bee748000dc02",
+          "sha256": "80ee705c9d44833b4823fb66c501f976735244cbc37f253155ca9da27bf28e0a",
+          "sha1": "db62ddd20d0f5cf3d5d7b373b394956078e53303",
+          "md5": "8361b37437f8f1d6d31d8b529b242621"
+        }
+      ]
+    }
+  ]
+}

@@ -138,6 +138,26 @@ Every format reports the same two callbacks:
 
 Banner uses `BannerListener`, interstitial / rewarded / app open use `AdShowListener`, native and icon use `NativeAdEventListener`. Each format below shows it.
 
+### Cross promotion or advertising: known at every step (all formats)
+
+Every ad is either your own cross promotion or an advertising ad, and you can tell at each step, with its campaign:
+
+| Where | What you get |
+|---|---|
+| Load succeeded | `onLoaded(info: AdInfo)` (called right after `onLoaded()`): `info.adSource` (`CROSS_PROMOTION` or `ADVERTISING`), `info.campaignId`, `info.creativeId`, `info.requestId`, `info.placementId`, `info.format` |
+| Load failed | `error.adSource` on the `AdError` in `onLoadFailed(error)`: which kind of ad had no fill |
+| Show, impression, click, close, show failed | `ad.adInfo` (`interstitial.adInfo`, `banner.adInfo`, `nativeAd.adInfo`), and `error.adSource` in `onShowFailed(error)` |
+| Paid | `value.source` and `value.campaignId` on `AdValue` |
+
+A failure that never got an answer from the backend (no network, timeout, a failed download, a bad response) counts as `ADVERTISING`, the fallback. `campaignId` is null for test ads. An older backend sends neither field: every error is then `ADVERTISING` and `campaignId` is null.
+
+```kotlin
+interstitial.load(object : AdLoadListener() {
+    override fun onLoaded(info: AdInfo) { Log.d("Ads", "loaded ${info.adSource} campaign ${info.campaignId}") }
+    override fun onLoadFailed(error: AdError) { Log.d("Ads", "failed for ${error.adSource}: ${error.message}") }
+})
+```
+
 ### Interstitial
 
 #### Load

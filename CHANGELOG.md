@@ -2,6 +2,9 @@
 
 Versions are `Major.Minor.Patch.Build`. `scripts/release.sh` adds each entry automatically from the commit messages.
 
+## 0.2.0.0
+- Ad source and campaign id on every ad callback and error
+
 ## 0.1.0.5
 - Privacy Policy default URL updated
 
