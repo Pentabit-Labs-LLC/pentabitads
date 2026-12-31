@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-ads-video/0.2.0.1/pentabit-ads-video-0.2.0.1.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-ads-video",
+    "version": "0.2.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-ads",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-video-iosArm64Main-0.2.0.1.klib",
+          "url": "pentabit-ads-video-iosarm64-0.2.0.1.klib",
+          "size": 48962,
+          "sha512": "35f781ceed1971dbaa1360ff0b29bd9a950757ad81698565ba10f387f2c6f16622876de31784a0247a5702665c71629574e6a19d384839186cdd3380e5eeacb6",
+          "sha256": "a48d7c0531ab3c26a47b2f1fdf65716f783933da1b05a6f0de11f9c4791c3974",
+          "sha1": "cad9c7caf30f446acdf40931a4d55fcfe0094d82",
+          "md5": "ce34c060cb68a1140186d4d5665b1187"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-ads-video-iosarm64-0.2.0.1-sources.jar",
+          "url": "pentabit-ads-video-iosarm64-0.2.0.1-sources.jar",
+          "size": 3487,
+          "sha512": "88a1f0a1b758700ed810f87ab8b76c523f689a52a027fa4317e8e27fe84bcf54487681697ba95de3561e7857414236e2e59a1d9639aea1afe32d0c5544376c65",
+          "sha256": "e5f86269ba71368c74b7e302581c914501284975a9f5fc19824cb513a69cae6e",
+          "sha1": "e94af20c2816d654007f74d84c8d7e4e296baf2c",
+          "md5": "acc8c10917b5d719c098b8f0c8368dbc"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-ads",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-video-iosarm64-0.2.0.1-metadata.jar",
+          "url": "pentabit-ads-video-iosarm64-0.2.0.1-metadata.jar",
+          "size": 3046,
+          "sha512": "0693196ab139b840d63d9409ca350756db401cf801fec21df31df1c77c194040224bf62c68fd76d58429ea2ac1a6817aa5a72dd5eb9ac60b8e5ed57734d0b142",
+          "sha256": "e2f493b5ca13d09ab18264c6ef91b99313e4a97897bb67cda8bdd3674bd17d8d",
+          "sha1": "5974a9335a8e2fb8c8a2714823fb2e0379a7c7c8",
+          "md5": "6a34657efc951a44cbe2a6f6de612070"
+        }
+      ]
+    }
+  ]
+}

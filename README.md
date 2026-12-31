@@ -1,6 +1,6 @@
 # Pentabit Ads SDK
 
-[![Latest version](https://img.shields.io/github/v/tag/Pentabit-Labs-LLC/pentabitads?label=latest%20version&color=blue)](https://github.com/Pentabit-Labs-LLC/pentabitads/releases)
+[![Latest version](https://img.shields.io/github/v/tag/Pentabit-Labs-LLC/pentabitads?label=latest%20version&color=blue&filter=!analytics-*)](https://github.com/Pentabit-Labs-LLC/pentabitads/releases)
 
 Show ads from the Pentabit ad network in your Android and iOS apps. Add the SDK, initialize it once, then **load** and **show** ads.
 
@@ -25,7 +25,7 @@ The SDK is hosted on a plain public Maven repository and a CocoaPod. No token or
 | Android (Kotlin/Java) | Maven repository, normal `dependencies {}` | [Android](#android-native) |
 | iOS (Swift) | CocoaPod `PentabitAds`, or add the XCFrameworks by hand | [iOS](#ios-native) |
 
-Every setup needs the same three modules at the same version: `pentabit-ads`, `pentabit-ads-video` and `pentabit-analytics`. Then you initialize once and load ads. The [CHANGELOG](CHANGELOG.md) lists what changed in each version.
+Every setup needs the same two modules at the same version: `pentabit-ads` and `pentabit-ads-video`. Then you initialize once and load ads. The [CHANGELOG](CHANGELOG.md) lists what changed in each version.
 
 **Contents:** [KMM](#kmm-kotlin-multiplatform) · [Android (Native)](#android-native) · [iOS (Native)](#ios-native) · [Consent and apps for children](#consent-and-apps-for-children) · [Errors](#errors) · [Testing](#testing) · [Best practices](#best-practices) · [Pentabit Analytics (action reporting)](#pentabit-analytics-action-reporting)
 
@@ -60,7 +60,6 @@ kotlin {
         commonMain.dependencies {
             implementation("com.pentabitlabs.pentabitads:pentabit-ads:LATEST_VERSION")
             implementation("com.pentabitlabs.pentabitads:pentabit-ads-video:LATEST_VERSION") // required: interstitial and rewarded ads are often video
-            implementation("com.pentabitlabs.pentabitads:pentabit-analytics:LATEST_VERSION") // required: action reporting, started by PentabitAds.initialize
         }
     }
 }
@@ -116,16 +115,7 @@ actual fun decodeImage(path: String): ImageBitmap? {
 
 ### Report in-app actions (required)
 
-Action reporting comes with the Ads SDK. `PentabitAds.initialize` starts it with the same app key, audience, debug setting and consent, so you make no extra initialize call (the `pentabit-analytics` dependency is listed in "Add the SDK" above). Installs and retention (days 1, 3, 7, 14 and 30) are reported automatically. Report the actions only your app knows; advertisers are billed on these actions, now and when the network runs paid campaigns:
-
-```kotlin
-PentabitAnalytics.trackRegistration()
-PentabitAnalytics.trackLevelReached(10)
-PentabitAnalytics.trackPurchase(revenue = 4.99, currency = "USD", productId = "gems_100")
-PentabitAnalytics.trackSubscribe(revenue = 9.99, currency = "USD", productId = "pro_monthly")
-```
-
-Full list and options: see "Pentabit Analytics" below.
+Installs, sessions and purchases are reported by a separate SDK, Pentabit Analytics. `PentabitAds.initialize` does not start it and `PentabitAds.setConsent` does not pass consent on: see [Pentabit Analytics](#pentabit-analytics-action-reporting) below.
 
 ### Revenue callbacks (all formats)
 
@@ -550,7 +540,6 @@ Add the Maven repository from the KMM section above to `settings.gradle.kts` fir
 dependencies {
     implementation("com.pentabitlabs.pentabitads:pentabit-ads:LATEST_VERSION")
     implementation("com.pentabitlabs.pentabitads:pentabit-ads-video:LATEST_VERSION") // required: interstitial and rewarded ads are often video
-    implementation("com.pentabitlabs.pentabitads:pentabit-analytics:LATEST_VERSION") // required: action reporting, started by PentabitAds.initialize
 }
 ```
 
@@ -579,16 +568,7 @@ class MyApp : Application() {
 
 ### Report in-app actions (required)
 
-Action reporting comes with the Ads SDK. `PentabitAds.initialize` starts it with the same app key, audience, debug setting and consent, so you make no extra initialize call (the `pentabit-analytics` dependency is listed in "Add the SDK" above). Installs and retention (days 1, 3, 7, 14 and 30) are reported automatically. Report the actions only your app knows; advertisers are billed on these actions, now and when the network runs paid campaigns:
-
-```kotlin
-PentabitAnalytics.trackRegistration()
-PentabitAnalytics.trackLevelReached(10)
-PentabitAnalytics.trackPurchase(revenue = 4.99, currency = "USD", productId = "gems_100")
-PentabitAnalytics.trackSubscribe(revenue = 9.99, currency = "USD", productId = "pro_monthly")
-```
-
-Full list and options: see "Pentabit Analytics" below.
+Installs, sessions and purchases are reported by a separate SDK, Pentabit Analytics. `PentabitAds.initialize` does not start it and `PentabitAds.setConsent` does not pass consent on: see [Pentabit Analytics](#pentabit-analytics-action-reporting) below.
 
 ### Revenue callbacks (all formats)
 
@@ -1026,7 +1006,7 @@ Listeners are classes: subclass them and override what you need. Swift has no de
 pod 'PentabitAds', :git => 'https://github.com/Pentabit-Labs-LLC/pentabitads.git', :tag => 'LATEST_VERSION'
 ```
 
-This brings in all three frameworks below. **Manual:** download `PentabitAds-iOS.zip` from `https://pentabit-labs-llc.github.io/pentabitads/ios/LATEST_VERSION/PentabitAds-iOS.zip` and add all three frameworks to your Xcode project: `PentabitAds.xcframework`, `PentabitAdsVideo.xcframework` and `PentabitAnalytics.xcframework`. The video framework is required (most interstitial and rewarded ads are video) and so is Analytics (action reporting, started by `PentabitAds.shared.initialize`; you do not initialize it yourself). They are static frameworks, so set *Embed* to **Do Not Embed**. Minimum deployment target: iOS 14.
+This brings in both frameworks below. **Manual:** download `PentabitAds-iOS.zip` from `https://pentabit-labs-llc.github.io/pentabitads/ios/LATEST_VERSION/PentabitAds-iOS.zip` and add the frameworks to your Xcode project: `PentabitAds.xcframework` and `PentabitAdsVideo.xcframework`. `PentabitAnalytics.xcframework` is a separate pod, see [Pentabit Analytics](#pentabit-analytics-action-reporting). The video framework is required (most interstitial and rewarded ads are video). They are static frameworks, so set *Embed* to **Do Not Embed**. Minimum deployment target: iOS 14.
 
 ### Initialize once
 
@@ -1055,18 +1035,7 @@ Define `isDebugBuild` yourself, for example with `#if DEBUG`.
 
 ### Report in-app actions (required)
 
-Action reporting comes with the Ads SDK. `PentabitAds.initialize` starts it with the same app key, audience, debug setting and consent, so you make no extra initialize call (the `pentabit-analytics` dependency is listed in "Add the SDK" above). Installs and retention (days 1, 3, 7, 14 and 30) are reported automatically. Report the actions only your app knows; advertisers are billed on these actions, now and when the network runs paid campaigns:
-
-```swift
-PentabitAnalytics.shared.trackRegistration(method: nil)
-PentabitAnalytics.shared.trackLevelReached(level: 10)
-PentabitAnalytics.shared.trackPurchase(revenue: 4.99, currency: "USD", productId: "gems_100")
-PentabitAnalytics.shared.trackSubscribe(revenue: 9.99, currency: "USD", productId: "pro_monthly")
-```
-
-On iOS, use `PentabitAnalytics.shared` after `import PentabitAnalytics`.
-
-Full list and options: see "Pentabit Analytics" below.
+Installs, sessions and purchases are reported by a separate SDK, Pentabit Analytics. `PentabitAds.initialize` does not start it and `PentabitAds.setConsent` does not pass consent on: see [Pentabit Analytics](#pentabit-analytics-action-reporting) below.
 
 ### Revenue callbacks (all formats)
 
@@ -1401,64 +1370,16 @@ A load or show failure gives you an `AdError` with a `code` and a `message`. The
 
 ## Pentabit Analytics (action reporting)
 
-The Analytics part of the SDK reports the actions advertisers pay for: installs, retention (days 1, 3, 7, 14, 30) and what users do after the install (registration, purchases and so on). It has nothing to show and no `load` or `show`.
+Pentabit Analytics is a separate SDK with its own **analytics key** (not the app key of this SDK). It reports installs, sessions, purchases, paywalls and ads. Advertisers are billed on what it reports, so **every app that uses the network needs it**. An app that uses the AppsKit SDK gets it from there and must not start it itself.
 
-This is **required in every app that uses the network**. Add the `pentabit-analytics` dependency (listed under "Add the SDK"); `PentabitAds.initialize` starts it, so you do not initialize it yourself. Advertisers are billed on these actions, now and when the network runs paid campaigns.
-
-In an advertised app that does not show ads, add only this module and initialize it with `PentabitAnalytics.initialize` as shown below.
-
-### Android
+Versions up to 0.2 started it inside `PentabitAds.initialize`. Now the app does it, and passes the user's consent to both SDKs:
 
 ```kotlin
-// app/build.gradle.kts
-implementation("com.pentabitlabs.pentabitads:pentabit-analytics:LATEST_VERSION")
+PentabitAds.initialize(this, PentabitAdsOptions(appKey = "YOUR_APP_KEY", audience = AudienceProfile.GENERAL, debug = BuildConfig.DEBUG))
+PentabitAnalytics.initialize(this, AnalyticsOptions(analyticsKey = "YOUR_ANALYTICS_KEY", audience = AudienceProfile.GENERAL, debug = BuildConfig.DEBUG))
+
+PentabitAds.setConsent(signals)
+PentabitAnalytics.setConsent(signals)
 ```
 
-```kotlin
-import com.pentabitlabs.pentabitads.analytics.PentabitAnalytics
-import com.pentabitlabs.pentabitads.analytics.AnalyticsOptions
-import com.pentabitlabs.pentabitads.analytics.initialize
-
-class MyApp : Application() {
-    override fun onCreate() {
-        super.onCreate()
-        PentabitAnalytics.initialize(this, AnalyticsOptions(appKey = "YOUR_APP_KEY", audience = AudienceProfile.GENERAL, debug = BuildConfig.DEBUG))
-    }
-}
-```
-
-The SDK reports installs and day 1, 3, 7, 14 and 30 retention by itself. You report the actions only your app knows, wherever they happen in your app:
-
-```kotlin
-PentabitAnalytics.trackRegistration()
-PentabitAnalytics.trackTutorialComplete()
-PentabitAnalytics.trackLevelReached(10)
-PentabitAnalytics.trackFeatureUsed("export_pdf")
-PentabitAnalytics.trackPurchase(revenue = 4.99, currency = "USD", productId = "gems_100")
-PentabitAnalytics.trackSubscribe(revenue = 9.99, currency = "USD", productId = "pro_monthly")
-PentabitAnalytics.track("watched_intro")             // your own event name: lower case letters, digits, underscores
-```
-
-Call `trackPurchase` and `trackSubscribe` once per transaction, after the store confirms it. If your app opens from an ad link, pass the link to Analytics:
-
-```kotlin
-override fun onNewIntent(intent: Intent) {
-    super.onNewIntent(intent)
-    intent.data?.let { PentabitAnalytics.handleDeepLink(it.toString()) }
-}
-```
-
-### iOS
-
-```swift
-import PentabitAnalytics
-
-PentabitAnalytics.shared.initialize(
-    context: PlatformContext(),
-    options: AnalyticsOptions(appKey: "YOUR_APP_KEY", audience: .general, debug: isDebugBuild)
-)
-PentabitAnalytics.shared.trackRegistration(method: nil)
-PentabitAnalytics.shared.trackPurchase(revenue: 4.99, currency: "USD", productId: "gems_100")
-```
-
-Add the Pentabit SKAdNetwork IDs to `SKAdNetworkItems` in Info.plist. Consent and child-directed settings work the same as for the Ads SDK (`PentabitAnalytics.setConsent`). In a child-directed app, Analytics sends nothing.
+Setup, all calls and the server contract are in the [pentabit-analytics](https://github.com/Pentabit-Labs-LLC/pentabit-analytics) repository.

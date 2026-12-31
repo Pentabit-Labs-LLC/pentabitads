@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-ads/0.2.0.1/pentabit-ads-0.2.0.1.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-ads",
+    "version": "0.2.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-iosX64Main-0.2.0.1.klib",
+          "url": "pentabit-ads-iosx64-0.2.0.1.klib",
+          "size": 204718,
+          "sha512": "395c38c7b8d90866d6f8ac44e36f797026a538d53ac74e3376bcc32ab3dba091a08659948c6210dd4b846889713fa7bd93c6bc40e90963adf1eb79a845f2e6d9",
+          "sha256": "64a5fdfe600ea8c634c5b9d82835e0aaa511d30f6a5d48d0d91864bae4c9a7a4",
+          "sha1": "e8bcc11cef6ba315edb02429e7b6c60d7486f141",
+          "md5": "ef40a57fe06d7066802e61675a5b233e"
+        }
+      ]
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-ads-iosx64-0.2.0.1-sources.jar",
+          "url": "pentabit-ads-iosx64-0.2.0.1-sources.jar",
+          "size": 26062,
+          "sha512": "bfb117c3789f32429e8401d227b7115168c466e6da7221924792c1b3e2f1592b4fbbb56c289fb35e78d6ec7fab960d8665b2225c643893573e378eac0e4791a5",
+          "sha256": "f004c24c46e0a6e6f8c80003af152cc37a38a2af7e12718dbd00908a426e7a3e",
+          "sha1": "39d366035aca83a22c14671b985a04346b7e7670",
+          "md5": "ce5e20e63454117f413ceffece706e1e"
+        }
+      ]
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-iosx64-0.2.0.1-metadata.jar",
+          "url": "pentabit-ads-iosx64-0.2.0.1-metadata.jar",
+          "size": 6762,
+          "sha512": "c4ec00d3f6ebc5456a5b5fe0f421547715b03f736cd1147b907b89777e0d84c7c908b1e3b44f9a3fcc14db1eb690e1555956992af8216ff7563cf1cf04f5d547",
+          "sha256": "aba660a4a988d209a67c02586d28b2fd0b1fae2e4ef43ad7fe587f8610261078",
+          "sha1": "9b06171a6cdaa4454c7814b913fe50b8f95068a3",
+          "md5": "2b08abcd33c3070128a7f7905a3f10b6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-platform/0.2.0.1/pentabit-platform-0.2.0.1.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-platform",
+    "version": "0.2.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "native-driver",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.16.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-platform-iosArm64Main-0.2.0.1.klib",
+          "url": "pentabit-platform-iosarm64-0.2.0.1.klib",
+          "size": 70169,
+          "sha512": "795e8b6964f30d4f2e19676fbef370b173903e5abf27d42018598a1b4c02a1017bf85a506134ddfbd1fae87a9b9bb89a68ee94adfa19c8c2f7407745bf24f784",
+          "sha256": "f7a6d7058b07e5bbc69bc4159811ff981f1232510028c3580d83005a0863ab6d",
+          "sha1": "57255ac8e95db4364afc000f6bc9f9186b898adb",
+          "md5": "17c566461a12f351cacf264f111ec9c6"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-platform-iosarm64-0.2.0.1-sources.jar",
+          "url": "pentabit-platform-iosarm64-0.2.0.1-sources.jar",
+          "size": 14427,
+          "sha512": "780e387ac069668bc22c1675a59c5ca09c7afe6fbce6072ef5da38f1dc18558938e5b458eb40a080209cf955fb1ce462449529e93566185dda48f9ed4053a3ac",
+          "sha256": "7727350119d024db1d09774ece90c8fc7f6c0937305a0ffb1d569592ec64432d",
+          "sha1": "cd446106de90c6ee5b50e39435f93b353614e167",
+          "md5": "40e199680b2162cfc4a747130ef3bdf1"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.1"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "native-driver",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.16.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-platform-iosarm64-0.2.0.1-metadata.jar",
+          "url": "pentabit-platform-iosarm64-0.2.0.1-metadata.jar",
+          "size": 3657,
+          "sha512": "3459b157a223fa179c0ebe3d8e7932dd7ccfd61c3390b3544ff37ec2c2520b320bf2da5f6edf31f2b3c8ac2dd0e7f4cb656f97a411e128fbb490c5be2075fe3c",
+          "sha256": "7655d1894e5733d107c9938989bddb65693ea6fd47447b45abf7ba68602132b8",
+          "sha1": "e7eebb74d5611fa84bd6ceb17b848548499ac347",
+          "md5": "6d91e354992033311a1bdee6bfec1a64"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-core/0.2.0.1/pentabit-core-0.2.0.1.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-core",
+    "version": "0.2.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-jvm-0.2.0.1.jar",
+          "url": "pentabit-core-jvm-0.2.0.1.jar",
+          "size": 385961,
+          "sha512": "9e2463cf1b7d26508645279f8858154597c2f9be331b5459c9d89a8fcb6b08fd96f4a2b55d01bf2ff003736d341f5574917e30f6fa03f9158eff08efb8e064ed",
+          "sha256": "b3f34dc1cc0741619fd872b6cfc20d2db7c097ed0b13087b07c8f196ebc5623d",
+          "sha1": "04a9088115645802a78632fca0b9cc9d4237705a",
+          "md5": "65c0c423cd0869c25d94db226ec32010"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-jvm-0.2.0.1.jar",
+          "url": "pentabit-core-jvm-0.2.0.1.jar",
+          "size": 385961,
+          "sha512": "9e2463cf1b7d26508645279f8858154597c2f9be331b5459c9d89a8fcb6b08fd96f4a2b55d01bf2ff003736d341f5574917e30f6fa03f9158eff08efb8e064ed",
+          "sha256": "b3f34dc1cc0741619fd872b6cfc20d2db7c097ed0b13087b07c8f196ebc5623d",
+          "sha1": "04a9088115645802a78632fca0b9cc9d4237705a",
+          "md5": "65c0c423cd0869c25d94db226ec32010"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "pentabit-core-jvm-0.2.0.1-sources.jar",
+          "url": "pentabit-core-jvm-0.2.0.1-sources.jar",
+          "size": 51324,
+          "sha512": "69090e3275937712169b0f746e8406fa35bfda5ffb353f8234f0461e5d06e5408257b45e702f2dab479e39c76e71dce735424a9ac5cd9eeb0e1dc8e64f7cf312",
+          "sha256": "0c648c050128a8dfd6630883b579b2cdacc8790d09aa9249e8ddd22e80d98d0b",
+          "sha1": "b41a11fb92d013a5d1b05485f1379f1c06e41019",
+          "md5": "eca8504337f4bf134269e43002ceaaf3"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,14 @@
 
 Versions are `Major.Minor.Patch.Build`. `scripts/release.sh` adds each entry automatically from the commit messages.
 
+## 0.2.0.1
+- Fix public repo path in release script
+- The release script no longer publishes Pentabit Analytics, which has its own
+- PentabitAds no longer starts Pentabit Analytics; apps start it themselves with their analytics key
+- README: remove the deep link step, apps do not need it
+- README: single onLoaded(info) and adSource examples
+- README: ad source and campaign id in every format example
+
 ## 0.2.0.0
 - Ad source and campaign id on every ad callback and error
 
