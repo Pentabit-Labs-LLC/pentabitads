@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-ads/0.2.0.2/pentabit-ads-0.2.0.2.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-ads",
+    "version": "0.2.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-iosArm64Main-0.2.0.2.klib",
+          "url": "pentabit-ads-iosarm64-0.2.0.2.klib",
+          "size": 204713,
+          "sha512": "5134ba3e838692ee56629050bd465d2f0cd2dc66c61e3ac13a5e59a0441d435f173cc0da68e97a0ff25ffa367df8cbb9312625f362e24a935775b7d153dcf227",
+          "sha256": "b59725255dcc181371a723cb6a390bcde1bdb374adc83805fed2740a4c015ffc",
+          "sha1": "3b94817c092daa50cc0aebf56cd31650565e3436",
+          "md5": "4f5e8d7bebb2c981622b2482f57ab770"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-ads-iosarm64-0.2.0.2-sources.jar",
+          "url": "pentabit-ads-iosarm64-0.2.0.2-sources.jar",
+          "size": 26062,
+          "sha512": "bfb117c3789f32429e8401d227b7115168c466e6da7221924792c1b3e2f1592b4fbbb56c289fb35e78d6ec7fab960d8665b2225c643893573e378eac0e4791a5",
+          "sha256": "f004c24c46e0a6e6f8c80003af152cc37a38a2af7e12718dbd00908a426e7a3e",
+          "sha1": "39d366035aca83a22c14671b985a04346b7e7670",
+          "md5": "ce5e20e63454117f413ceffece706e1e"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-iosarm64-0.2.0.2-metadata.jar",
+          "url": "pentabit-ads-iosarm64-0.2.0.2-metadata.jar",
+          "size": 6762,
+          "sha512": "e0fc387cbab39ba03bf2b022be550dba45f94d9f2c811f8de26a2facbd2bbaabf88dfe5ebbde03f8e777cda6974aff2be1007133c597e020f18b9c96b7048b0c",
+          "sha256": "dc3a61cbdc00c9fcea8490a259798659c23d5ee2ad2f3a3aa537d80230b47528",
+          "sha1": "5be3baff0115d8bfcbe710ff0f2d39798d3a203f",
+          "md5": "077a8e54c13d0a8b54a45352562222ab"
+        }
+      ]
+    }
+  ]
+}

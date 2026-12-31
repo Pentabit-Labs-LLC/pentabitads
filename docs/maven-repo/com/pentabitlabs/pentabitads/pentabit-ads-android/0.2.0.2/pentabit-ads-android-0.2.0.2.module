@@ -1,0 +1,191 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-ads/0.2.0.2/pentabit-ads-0.2.0.2.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-ads",
+    "version": "0.2.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-release.aar",
+          "url": "pentabit-ads-android-0.2.0.2.aar",
+          "size": 144540,
+          "sha512": "fa1e38a5a9c9e06b281a92d35b5949af81b3558c355c5b5b64891ced94c19a7db3e85c4b7e4ab8af09b25638dfe61464494ce975b885da014595a2e35d3c4e87",
+          "sha256": "1add8c16463613ebbe96c3c296d237f5c91e95289973b59aa170ce2e18f64881",
+          "sha1": "bbf31c060f1d78c9bc47e3f4073284ff33930af1",
+          "md5": "3476533b25aa3432cfc83585b967f433"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-ads-release.aar",
+          "url": "pentabit-ads-android-0.2.0.2.aar",
+          "size": 144540,
+          "sha512": "fa1e38a5a9c9e06b281a92d35b5949af81b3558c355c5b5b64891ced94c19a7db3e85c4b7e4ab8af09b25638dfe61464494ce975b885da014595a2e35d3c4e87",
+          "sha256": "1add8c16463613ebbe96c3c296d237f5c91e95289973b59aa170ce2e18f64881",
+          "sha1": "bbf31c060f1d78c9bc47e3f4073284ff33930af1",
+          "md5": "3476533b25aa3432cfc83585b967f433"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "pentabit-ads-android-0.2.0.2-sources.jar",
+          "url": "pentabit-ads-android-0.2.0.2-sources.jar",
+          "size": 32634,
+          "sha512": "a7cec290cafdb4ef27cf10f6b89f0cfd2b278a28df2e71bcfcbef8ce8e635cf023b364892830a27ebff9b07bebc6461001a13b2472210b46a8dae6f0cf83e327",
+          "sha256": "295b64fdae8c3d1d0340dbf0fca8a6fc77f519b8dcfa5e935c4431b8ab2c0f43",
+          "sha1": "f685b4ad208258f3e9e9136b5cb669acd9139013",
+          "md5": "ae3d7a3e1e4c0bf00948acf960f92ce3"
+        }
+      ]
+    }
+  ]
+}

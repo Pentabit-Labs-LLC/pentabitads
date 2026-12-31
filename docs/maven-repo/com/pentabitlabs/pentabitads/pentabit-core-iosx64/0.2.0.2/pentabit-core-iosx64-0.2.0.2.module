@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-core/0.2.0.2/pentabit-core-0.2.0.2.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-core",
+    "version": "0.2.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-iosX64Main-0.2.0.2.klib",
+          "url": "pentabit-core-iosx64-0.2.0.2.klib",
+          "size": 334879,
+          "sha512": "ad78541f093c274069c0437f8030d14cf84063c96a8de00b359b08e7f58ebe55940fc4be583b699acdf10ef7fa405134c8b6fdc508385289a9f7f025a22f4dcb",
+          "sha256": "c85eec79162e6c205e49be0fd6c3a4aac6585d04fc3fa6865c73da1b50d75f6e",
+          "sha1": "fff607089a8bea42af215e945ad84bbdf80e1e77",
+          "md5": "c0a516f7544d5f615b36381678fc13f2"
+        }
+      ]
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-core-iosx64-0.2.0.2-sources.jar",
+          "url": "pentabit-core-iosx64-0.2.0.2-sources.jar",
+          "size": 51326,
+          "sha512": "355c10ad80f01b3104603a0ad014f1293ab17448da7f74d2cb734978b1e2559872a9cbca3fd123083d103e02cfcb5ca1d2d3ffbafe1a08530acd4c35674803d4",
+          "sha256": "72312845d2b074fa39b135a2c0066ca8eac43ecc3d960a6e6b79eb3c93c1920f",
+          "sha1": "7df25f392b911b0adccc8b11c912dbdd5fe1734b",
+          "md5": "384c1a65309ea73d6223eed83b399317"
+        }
+      ]
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-iosx64-0.2.0.2-metadata.jar",
+          "url": "pentabit-core-iosx64-0.2.0.2-metadata.jar",
+          "size": 2494,
+          "sha512": "47de6f3621bc60239b3aa3ac2a50d177553886b12c1c8684be70c7719d93dc1c8d07a7a184e4c06f11685c47d5c6e046f513f694a035547f4d4884e826266c47",
+          "sha256": "a855717a66b62169fb1655dba6828a3bf392e10b4966d04240f793b1879b4727",
+          "sha1": "031a99ae86cf238bf65b81814686a5300949d076",
+          "md5": "ea1db0911ebf156bdbc0b3c2c952c57e"
+        }
+      ]
+    }
+  ]
+}

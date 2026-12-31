@@ -2,6 +2,9 @@
 
 Versions are `Major.Minor.Patch.Build`. `scripts/release.sh` adds each entry automatically from the commit messages.
 
+## 0.2.0.2
+- Maintenance release
+
 ## 0.2.0.1
 - Fix public repo path in release script
 - The release script no longer publishes Pentabit Analytics, which has its own

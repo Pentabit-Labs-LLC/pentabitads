@@ -1,0 +1,337 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-core",
+    "version": "0.2.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-core-metadata-0.2.0.2.jar",
+          "url": "pentabit-core-0.2.0.2.jar",
+          "size": 41399,
+          "sha512": "46fec108a5adafc3a7a4f9e7835bc4d546f0f6461707c0fcc5495dfa9d8cec173c5a67c6cb44dde8cc11fc8979d6775f5b14f10a47bf17ace85db85ac74bc626",
+          "sha256": "88ddbae3de603fb90f82ea0af9bff1c4251d580852f8002fdd5dba079803b6aa",
+          "sha1": "b37f7ee5a4e432f8725f7cf1c6e808800deb242b",
+          "md5": "8a9fb43a428492ff6bdedc4aed65b656"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "pentabit-core-kotlin-0.2.0.2-sources.jar",
+          "url": "pentabit-core-0.2.0.2-sources.jar",
+          "size": 51326,
+          "sha512": "4114f52ddb1af4247c9f5ac6a51e4b444284ed25e892c8a141ebcb42760a4dc9f91e82e8416ea29fa36669421b57de932e67de86e63c483a6f6cb67c14c67a36",
+          "sha256": "90bd534730b5d60ecfaa9d4e49cc32e26df94e8b4fd19397f54ac5425e6ef291",
+          "sha1": "fe6163115f2a3af7bc7bdc27e35b008517a36c93",
+          "md5": "99dfd3a4e69f8ecd5c107cb41b8d187a"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-android/0.2.0.2/pentabit-core-android-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-android",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-android/0.2.0.2/pentabit-core-android-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-android",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-android/0.2.0.2/pentabit-core-android-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-android",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iosarm64/0.2.0.2/pentabit-core-iosarm64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iosarm64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iosarm64/0.2.0.2/pentabit-core-iosarm64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iosarm64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iosarm64/0.2.0.2/pentabit-core-iosarm64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iosarm64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iossimulatorarm64/0.2.0.2/pentabit-core-iossimulatorarm64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iossimulatorarm64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iossimulatorarm64/0.2.0.2/pentabit-core-iossimulatorarm64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iossimulatorarm64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iossimulatorarm64/0.2.0.2/pentabit-core-iossimulatorarm64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iossimulatorarm64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iosx64/0.2.0.2/pentabit-core-iosx64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iosx64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iosx64/0.2.0.2/pentabit-core-iosx64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iosx64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-iosx64/0.2.0.2/pentabit-core-iosx64-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-iosx64",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-jvm/0.2.0.2/pentabit-core-jvm-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-jvm",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-jvm/0.2.0.2/pentabit-core-jvm-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-jvm",
+        "version": "0.2.0.2"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../pentabit-core-jvm/0.2.0.2/pentabit-core-jvm-0.2.0.2.module",
+        "group": "com.pentabitlabs.pentabitads",
+        "module": "pentabit-core-jvm",
+        "version": "0.2.0.2"
+      }
+    }
+  ]
+}

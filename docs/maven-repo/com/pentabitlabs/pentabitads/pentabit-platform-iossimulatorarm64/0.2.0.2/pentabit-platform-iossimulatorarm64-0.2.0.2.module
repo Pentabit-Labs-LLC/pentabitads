@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-platform/0.2.0.2/pentabit-platform-0.2.0.2.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-platform",
+    "version": "0.2.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "native-driver",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.16.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-platform-iosSimulatorArm64Main-0.2.0.2.klib",
+          "url": "pentabit-platform-iossimulatorarm64-0.2.0.2.klib",
+          "size": 70235,
+          "sha512": "b225e5bee36cb798627725a490bd245cde9b429a47b2c0d70a8599aef1805b676236c44d786fe3f14917f1c8463c91679d3c1fae80143d4ddf2ced5e00f59d66",
+          "sha256": "5590d307bda23146dfc455322386f01407034b092d28517e6b77832c8a3b8fab",
+          "sha1": "32b83a97c6c50435c68dfa7dac14f56805d4e9b9",
+          "md5": "cf70538b4946574a48561dc30064a606"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-platform-iossimulatorarm64-0.2.0.2-sources.jar",
+          "url": "pentabit-platform-iossimulatorarm64-0.2.0.2-sources.jar",
+          "size": 14427,
+          "sha512": "780e387ac069668bc22c1675a59c5ca09c7afe6fbce6072ef5da38f1dc18558938e5b458eb40a080209cf955fb1ce462449529e93566185dda48f9ed4053a3ac",
+          "sha256": "7727350119d024db1d09774ece90c8fc7f6c0937305a0ffb1d569592ec64432d",
+          "sha1": "cd446106de90c6ee5b50e39435f93b353614e167",
+          "md5": "40e199680b2162cfc4a747130ef3bdf1"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.2"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "native-driver",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.16.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-platform-iossimulatorarm64-0.2.0.2-metadata.jar",
+          "url": "pentabit-platform-iossimulatorarm64-0.2.0.2-metadata.jar",
+          "size": 3657,
+          "sha512": "f9ed6f8fcb01a8f8ec67a13590e6084c739ed1eee24f20bc68004483146dee35b04d64b686731615ecee5cf425e438d5dd358eb39cad327bad620044fb48259e",
+          "sha256": "549eb3d2c9a69a4f0066d7a4e6d7ac8238ed71d3e842f3f05aa4b7e3013aec9b",
+          "sha1": "2e1028259b36bf0bfaee857b9a3a0c3eb96f7e25",
+          "md5": "b4914be1500e432838b528ec2636e693"
+        }
+      ]
+    }
+  ]
+}
