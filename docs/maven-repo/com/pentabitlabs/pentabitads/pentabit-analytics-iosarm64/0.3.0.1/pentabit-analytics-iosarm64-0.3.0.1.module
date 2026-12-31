@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pentabit-analytics/0.3.0.1/pentabit-analytics-0.3.0.1.module",
+    "group": "com.pentabitlabs.pentabitads",
+    "module": "pentabit-analytics",
+    "version": "0.3.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "native-driver",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iosArm64Main-0.3.0.1.klib",
+          "url": "pentabit-analytics-iosarm64-0.3.0.1.klib",
+          "size": 177223,
+          "sha512": "2eb95ecfb316eaae498bba727d9fcc2fc86ce27b975fce6cd58de951c42cf4794dd9811e9934dd2930825ffbeaefaceb4aa5b2f333e2ac9098301fbd24e3e942",
+          "sha256": "154dacb706d16cd16235be19a851e26d79a5847da63fd6125a99294c1d81cb7f",
+          "sha1": "c3ce1fca6de7b72cbd43457fe0f1c4d6d3126e18",
+          "md5": "be03a6fa6ee5ef76afd44cd9a1001318"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "pentabit-analytics-iosarm64-0.3.0.1-sources.jar",
+          "url": "pentabit-analytics-iosarm64-0.3.0.1-sources.jar",
+          "size": 32074,
+          "sha512": "bc99193fd6f4e2e0f0c2697da3e1e40e732c37b81b8572b6efeb90885b90b1ea2f5c1b66b0f9f2352873b200444164635c042fe74b3e5392df38749b30cde02e",
+          "sha256": "d2c3c2fda8b090f80684f3156f7b1a73b2acfd271bc3ed0d790acc01adb8c5e6",
+          "sha1": "98537dde82676d4b70c4cea6bff8cb7be6babb31",
+          "md5": "7d84381fddc5bf7b0349d714d9be388a"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-core",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "com.pentabitlabs.pentabitads",
+          "module": "pentabit-platform",
+          "version": {
+            "requires": "0.2.0.0"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "runtime",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        },
+        {
+          "group": "app.cash.sqldelight",
+          "module": "native-driver",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pentabit-analytics-iosarm64-0.3.0.1-metadata.jar",
+          "url": "pentabit-analytics-iosarm64-0.3.0.1-metadata.jar",
+          "size": 2736,
+          "sha512": "fa7fc2bdfb3db321e846416b0392b75d5070e50c33b32f5d3e8ec4b14322692ce8e53c2003b3378ca237748f3860494d4b785bc50d0226433b92b8a3600b617a",
+          "sha256": "9c47a42c7005bbf4fa77f855dd82517a434d23158e1b751b7f54a802484cb503",
+          "sha1": "939db67fcab8d550c6cfcce460462cdadb5ccc36",
+          "md5": "ec11caf689674ff4a75449128d31b78c"
+        }
+      ]
+    }
+  ]
+}

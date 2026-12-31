@@ -169,7 +169,7 @@ PentabitAnalytics.shared.reportEvent(name: "watched_intro", params: [:])
 
 For the developer who adds this SDK to the AppsKit SDK v2. AppsKit then stops sending analytics itself.
 
-1. **Start** in AppsKit's own start, before the config is loaded: `PentabitAnalytics.initialize(context, AnalyticsOptions(analyticsKey = null, audience = …, debug = …))`. Call it from `Application.onCreate` so sessions are complete. In common code use `initialize(PlatformContext, …)`.
+1. **Start** in AppsKit's own start, before the config is loaded: `PentabitAnalytics.initialize(context, AnalyticsOptions(analyticsKey = null, audience = …, debug = …, appsKitVersion = SDK_VERSION))`. Call it from `Application.onCreate` so sessions are complete. In common code use `initialize(PlatformContext, …)`.
 2. **When a config is ready** (from the cache or the network): `setAnalyticsKey(SETTINGS.ANALYTICS_KEY)` and `setConfigInfo(ConfigInfo(SETTINGS.VERSION, ads SETTINGS.VARIANT_ID, paywalls SETTINGS.VARIANT_ID))`. If the key is missing, do nothing: events wait.
 3. **Consent:** call `setConsent` wherever AppsKit already passes consent to the Ads SDK. `PentabitAds.setConsent` does not do it.
 4. **Report** where AppsKit records its events today:
